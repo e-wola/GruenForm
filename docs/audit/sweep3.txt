@@ -1,0 +1,5 @@
+checked 96 page-width combinations, 9 issue instances
+- [6x] info: 22 text elements over photos not contrast-checked (hero/photo overlays)
+    e.g. /@320, /@375, /@390, /@768
+- [3x] horizontal scroll: page Npx > viewport Npx
+    e.g. /kontakt/@320, /datenschutz/@320, /datenschutz/@375

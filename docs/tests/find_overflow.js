@@ -1,0 +1,3 @@
+const vw = document.documentElement.clientWidth; const res = [];
+document.querySelectorAll('body *').forEach((e) => { const r = e.getBoundingClientRect(); if (r.width && (r.right > vw + 1 || r.left < -1)) { let p = e, clipped = false; while ((p = p.parentElement)) { const o = getComputedStyle(p).overflowX; if (o === 'auto' || o === 'hidden' || o === 'clip' || o === 'scroll') { clipped = true; break; } } if (!clipped) res.push(e.tagName + '.' + (e.className.baseVal ?? e.className) + ' ' + Math.round(r.left) + '→' + Math.round(r.right)); } });
+return { vw, sw: document.documentElement.scrollWidth, res: res.slice(0, 15) };

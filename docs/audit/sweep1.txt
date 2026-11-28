@@ -1,0 +1,105 @@
+checked 96 page-width combinations, 254 issue instances
+- [17x] contrast 2.24:1 (Npx) span "01"
+    e.g. /@320, /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320
+- [17x] contrast 2.24:1 (Npx) span "02"
+    e.g. /@320, /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320
+- [17x] contrast 2.24:1 (Npx) span "03"
+    e.g. /@320, /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320
+- [17x] contrast 2.24:1 (Npx) span "04"
+    e.g. /@320, /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320
+- [12x] contrast 2.24:1 (Npx) span "05"
+    e.g. /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320, /leistungen/rasen-bepflanzung-bewaesserung/@320
+- [10x] contrast 2.24:1 (Npx) b "01"
+    e.g. /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320, /leistungen/rasen-bepflanzung-bewaesserung/@320
+- [10x] contrast 2.24:1 (Npx) b "02"
+    e.g. /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320, /leistungen/rasen-bepflanzung-bewaesserung/@320
+- [10x] contrast 2.24:1 (Npx) b "03"
+    e.g. /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320, /leistungen/rasen-bepflanzung-bewaesserung/@320
+- [10x] contrast 2.24:1 (Npx) b "04"
+    e.g. /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320, /leistungen/rasen-bepflanzung-bewaesserung/@320
+- [10x] touch target 150x43 < 44: a.btn "Dazu anfragen"
+    e.g. /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320, /leistungen/rasen-bepflanzung-bewaesserung/@320
+- [10x] text Npx: span.band__cap "Symbolbild"
+    e.g. /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320, /leistungen/rasen-bepflanzung-bewaesserung/@320
+- [8x] horizontal scroll: page Npx > viewport Npx
+    e.g. /leistungen/gartengestaltung/@320, /leistungen/terrassen-pflaster/@320, /leistungen/zaun-mauern-sichtschutz/@320, /leistungen/rasen-bepflanzung-bewaesserung/@320
+- [6x] info: 22 text elements over photos not contrast-checked (hero/photo overlays)
+    e.g. /@320, /@375, /@390, /@768
+- [5x] text Npx: p.journey__tag "Kontaktaufnahme"
+    e.g. /@320, /preise-ablauf/@320, /@375, /preise-ablauf/@375
+- [5x] text Npx: p.journey__tag "Vor Ort"
+    e.g. /@320, /preise-ablauf/@320, /@375, /preise-ablauf/@375
+- [5x] text Npx: p.journey__tag "Schriftlich"
+    e.g. /@320, /preise-ablauf/@320, /@375, /preise-ablauf/@375
+- [5x] text Npx: p.journey__tag "Bauphase"
+    e.g. /@320, /preise-ablauf/@320, /@375, /preise-ablauf/@375
+- [5x] text Npx: p.journey__tag "Danach"
+    e.g. /@320, /preise-ablauf/@320, /@375, /preise-ablauf/@375
+- [4x] touch target 142x43 < 44: a.btn "Zur Startseite"
+    e.g. /danke/@320, /404.html@320, /danke/@375, /404.html@375
+- [3x] contrast 2.46:1 (Npx) span.scard__n "01"
+    e.g. /@320, /@375, /@390
+- [3x] contrast 1.92:1 (Npx) span.scard__n "02"
+    e.g. /@320, /@375, /@390
+- [3x] contrast 1.93:1 (Npx) span.scard__n "03"
+    e.g. /@320, /@375, /@390
+- [3x] contrast 2.23:1 (Npx) span.scard__n "04"
+    e.g. /@320, /@375, /@390
+- [3x] contrast 1.92:1 (Npx) span.scard__n "05"
+    e.g. /@320, /@375, /@390
+- [2x] contrast 2.24:1 (Npx) span.index__n "01"
+    e.g. /leistungen/@320, /leistungen/@375
+- [2x] contrast 2.24:1 (Npx) span.index__n "02"
+    e.g. /leistungen/@320, /leistungen/@375
+- [2x] contrast 2.24:1 (Npx) span.index__n "03"
+    e.g. /leistungen/@320, /leistungen/@375
+- [2x] contrast 2.24:1 (Npx) span.index__n "04"
+    e.g. /leistungen/@320, /leistungen/@375
+- [2x] contrast 2.24:1 (Npx) span.index__n "05"
+    e.g. /leistungen/@320, /leistungen/@375
+- [2x] touch target 66x42 < 44: button.chip "Alle"
+    e.g. /projekte/@320, /projekte/@375
+- [2x] touch target 159x42 < 44: button.chip "Gartengestaltung"
+    e.g. /projekte/@320, /projekte/@375
+- [2x] touch target 166x42 < 44: button.chip "Terrasse & Pflaster"
+    e.g. /projekte/@320, /projekte/@375
+- [2x] touch target 164x42 < 44: button.chip "Zaun & Sichtschutz"
+    e.g. /projekte/@320, /projekte/@375
+- [2x] touch target 154x42 < 44: button.chip "Rasen & Pflanzen"
+    e.g. /projekte/@320, /projekte/@375
+- [2x] touch target 83x42 < 44: button.chip "Pflege"
+    e.g. /projekte/@320, /projekte/@375
+- [2x] text Npx: span.tag "Symbolbild"
+    e.g. /projekte/@320, /projekte/@375
+- [2x] touch target 214x43 < 44: a#c-cta.btn "Genauen Preis anfragen"
+    e.g. /preise-ablauf/@320, /preise-ablauf/@375
+- [2x] touch target 152x43 < 44: a.btn "0160 81634092"
+    e.g. /ueber-uns/@320, /ueber-uns/@375
+- [2x] touch target 121x43 < 44: a.btn "WhatsApp"
+    e.g. /ueber-uns/@320, /ueber-uns/@375
+- [2x] contrast 2.50:1 (Npx) i "01"
+    e.g. /kontakt/@320, /kontakt/@375
+- [2x] contrast 2.50:1 (Npx) i "02"
+    e.g. /kontakt/@320, /kontakt/@375
+- [2x] contrast 2.50:1 (Npx) i "03"
+    e.g. /kontakt/@320, /kontakt/@375
+- [2x] contrast 2.50:1 (Npx) i "04"
+    e.g. /kontakt/@320, /kontakt/@375
+- [2x] contrast 2.50:1 (Npx) i "05"
+    e.g. /kontakt/@320, /kontakt/@375
+- [2x] contrast 2.50:1 (Npx) i "+"
+    e.g. /kontakt/@320, /kontakt/@375
+- [2x] touch target 94x43 < 44: button.btn "Weiter"
+    e.g. /kontakt/@320, /kontakt/@375
+- [2x] text Npx: small "Anrufen"
+    e.g. /kontakt/@320, /kontakt/@375
+- [2x] text Npx: small "WhatsApp"
+    e.g. /kontakt/@320, /kontakt/@375
+- [2x] text Npx: small "Adresse"
+    e.g. /kontakt/@320, /kontakt/@375
+- [2x] touch target 170x43 < 44: a.btn "Beispiele ansehen"
+    e.g. /danke/@320, /danke/@375
+- [2x] touch target 123x43 < 44: a.btn "Leistungen"
+    e.g. /404.html@320, /404.html@375
+- [2x] touch target 103x43 < 44: a.btn "Kontakt"
+    e.g. /404.html@320, /404.html@375

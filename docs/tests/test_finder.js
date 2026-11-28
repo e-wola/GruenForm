@@ -1,0 +1,11 @@
+const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+const pick = (n, v) => { const r = $(`input[name=${n}][value=${v}]`); r.checked = true; r.dispatchEvent(new Event('change', { bubbles: true })); };
+const out = {};
+out.before = $('.finder__out').textContent.trim().slice(0, 60);
+pick('start', 'neu'); out.after_one = $('.finder__out').textContent.trim().slice(0, 40);
+pick('wish', 'sitzen'); out.sitzen = $('.finder__res h3')?.textContent;
+pick('wish', 'grenze'); out.grenze = $('.finder__res h3')?.textContent;
+pick('start', 'pflege'); pick('wish', 'leicht'); out.pflege_leicht = $('.finder__res h3')?.textContent;
+pick('start', 'umbau'); pick('wish', 'gesamt'); pick('when', 'bald'); out.gesamt = [$('.finder__res h3')?.textContent, $('.finder__res').textContent.includes('Wunschzeitraum')];
+out.links = $$('.finder__res a').map((a) => a.getAttribute('href'));
+return out;
